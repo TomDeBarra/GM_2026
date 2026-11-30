@@ -1,7 +1,5 @@
 [README.md](https://github.com/user-attachments/files/35402976/README.md)# Assignment 4 — Unity MCP Setup Instructions
 
-This guide explains how to connect **Claude Desktop** to the Unity project using **Model Context Protocol (MCP)**. Once configured, Claude can call the `move_forward` tool to make the player character walk forward for **5 seconds**.
-
 ## 1. Files already included in the repository
 
 The project already contains the required code:
