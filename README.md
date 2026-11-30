@@ -27,3 +27,19 @@ This command probably will not work if you don't have Python already installed.
 **How it works:** Claude Desktop → Python MCP server (`server.py`) → Flask HTTP endpoint → Unity `MCPController.cs` → `PlayerMovement.cs`.
 
 ## 2. Install Ollama
+Install Ollama manually (download setup exe, click install manually in grey on download page)
+Open a new cmd prompt (if you have one already open, close and reopen it)
+Enter the following and leave cmd prompt open
+ollama --version (verify that ollama is installed if not try reopening cmd)
+ollama pull qwen3:4b-instruct
+ollama serve (this should say ollama is already running if not it will start it)
+ollama run qwen3:4b-instruct (this will start up the chatbot, essential for the MCP to work)
+
+## 3. Run server.py
+
+Go into your file directory in file explorer where you have server.py in my downloaded repo
+Type cmd in the search bar to open up cmd prompt in that directory
+Enter "python server.py"
+
+## 4. Run Unity game
+If you did the previous steps correctly you will be able to type move forward and the character will move forward as a result of instructions sent to Ollama from Unity
