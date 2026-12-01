@@ -42,3 +42,5 @@ Enter "python server.py"
 
 ## 4. Run Unity game
 If you did the previous steps correctly you will be able to type move forward and the character will move forward as a result of instructions sent to Ollama from Unity
+
+Try telling it to do something it cannot do/does not recognise like "do a backflip" and you will receive an AI response telling you it cannot do that if it is working.
